@@ -20,6 +20,6 @@ PclFunctions extends {
 | [v1.0.0](https://github.com/SierraKomodo/PhpCommonLibrary/releases/tag/v1.0.0) | `PclFunctions::Class` introduced |
 
 ## Table of Contents
-* [PclFunctions::iif](API-PclFunctions-iif) - Emulates the functionality of `$iif()` as it exists in mSL. Serves as an
+* [PclFunctions::iif()](API-PclFunctions-iif()) - Emulates the functionality of `$iif()` as it exists in mSL. Serves as an
 alternative to the ternary operator `?:`
-* [PclFunctions::stripExcessSpaces](API-PclFunctions-stripExcessSpaces) - Removes double/triple/etc spaces from a string
+* [PclFunctions::stripExcessSpaces()](API-PclFunctions-stripExcessSpaces()) - Removes double/triple/etc spaces from a string
