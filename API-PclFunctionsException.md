@@ -2,7 +2,8 @@
 
 ## Introduction
 
-Exception thrown by `PclFunctions`.
+Exception thrown by `PclFunctions`. Try-Catch blocks using `PclFunctions` should catch this exception and utilize
+predefined error codes in error handling.
 
 This class extends [PclExceptionWithCode](API-PclExceptionWithCode)
 
