@@ -12,7 +12,7 @@ This class extends [\Exception](http://php.net/manual/en/class.exception.php)
 ```php
 PclExceptionWithCode extends \Exception {
     /* Constants */
-    const ERR_UNDEFINED = -1
+    const int ERR_UNDEFINED = -1
 
     /* Inherited Properties */
     protected int $code ;
