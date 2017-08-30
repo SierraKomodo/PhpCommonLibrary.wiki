@@ -43,3 +43,13 @@ PclExceptionWithCode extends \Exception {
 
 ## Table of Contents
 * [PclExceptionWithCode::__construct](API-PclExceptionWithCode-__construct) - Construct a new `PclExceptionWithCode` object
+
+## Usage
+As an API developer, this class can be extended to provide exception classes that include a set of pre-defined error
+code constants. These error codes are intended to allow easier parsing of specific types of exceptions without needing
+to define and manage several exception classes. The message property is reserved for a user-readable description of what
+caused the exception to be thrown. The [`INILib\IniFileException`](https://github.com/SierraKomodo/INILib/blob/master/src/IniFileException.php)
+class from the IniLib library makes a good example.
+
+As a developer including an API that utilizes exceptions with codes, your Try-Catch blocks should attempt to catch the
+APIs extended exception, then use the defined error codes to determine how to handle the error.
