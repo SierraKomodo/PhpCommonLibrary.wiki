@@ -42,7 +42,7 @@ PclExceptionWithCode extends \Exception {
 | [v1.0.0](https://github.com/SierraKomodo/PhpCommonLibrary/releases/tag/v1.0.0) | `PclExceptionWithCode::Class` introduced |
 
 ## Table of Contents
-* [PclExceptionWithCode::__construct()](API-PclExceptionWithCode::__construct()) - Construct a new `PclExceptionWithCode` object
+* [PclExceptionWithCode::__construct()](API-PclExceptionWithCode-__construct()) - Construct a new `PclExceptionWithCode` object
 
 ## Usage
 As an API developer, this class can be extended to provide exception classes that include a set of pre-defined error
