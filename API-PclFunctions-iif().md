@@ -25,7 +25,6 @@ Returns `$parTrue` if `$parCondition` evaluates to `TRUE`, or `$parFalse` if `FA
 ## Examples
 ### Example #1 Checking if a number is even or odd
 ```php
-<?php
 $num = mt_rand(0, 100);
 echo "Number {$num} is " . PclFunctions::iif($num % 2 == 0, 'even', 'odd');
 ```
@@ -38,7 +37,6 @@ Number 32 is even
 
 ### Example #2 Strict condition checking
 ```php
-<?php
 $var = 1;
 echo "Non strict comparison says this variable is: " . PclFunctions::iif($var, 'TRUE', 'FALSE') . "\r\n";
 echo "Strict comparison says this variable is: " . PclFunctions::iif($var, 'TRUE', 'FALSE', true) . "\r\n";
