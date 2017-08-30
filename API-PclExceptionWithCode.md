@@ -21,7 +21,7 @@ PclExceptionWithCode extends \Exception {
     protected string $message ;
 
     /* Methods */
-    public void __construct ( [ string $message = "" [, integer $code = self::ERR_UNDEFINED [, Exception $previous = null ] ] ] )
+    public void __construct ( [ string $message = "" [, integer $code = self::ERR_UNDEFINED [, Exception $previous = null ]]] )
 
     /* Inherited Methods */
     final public string Exception::getMessage ( void )
