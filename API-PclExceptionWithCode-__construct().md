@@ -9,13 +9,13 @@ public void PclExceptionWithCode::__construct ([ string $message = "" [, int $co
 Constructs the exception with code. Note the main difference from `\Exception::__construct()` is the definition of a default `$code`.
 
 ## Parameters
-###message
+### message
 The Exception message to throw. This should be a user readable message describing why the exception was thrown.
 
-###code
+### code
 The Exception code. This should be one of the pre-defined error code constants in your class that extends `PclExceptionWithCode`.
 
-###previous
+### previous
 The previous exception used for exception chaining
 
 ## Changelog
