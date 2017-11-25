@@ -29,6 +29,6 @@ The above example will output something similar to:
 
 ```
 User input was: '  This is   a string  '
-With spaces stripped: '  This is a string  '
+With spaces stripped: ' This is a string '
 With trim set to TRUE: 'This is a string'
 ```
