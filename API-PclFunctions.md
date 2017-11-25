@@ -7,7 +7,7 @@ The PclFunctions class a series of general use common functions.
 ## Class synopsis
 
 ```php
-PclFunctions extends {
+PclFunctions {
     /* Methods */
     public static mixed iif ( mixed $parCondition [, mixed $parTrue = null [, mixed $parFalse = null [, bool $parString = false ]]] )
     public static string stripExcessSpaces ( string $parString [, bool $parTrim = false )
